@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Games Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="Snapchat-483414800.jpg" alt="Games Banner" class="banner-image">
+        <h1>🎮 Online Games Hub</h1>
+        <p>Choose a game to play!</p>
+    </header>
+
+    <main>
+        <div class="games-grid">
+            <div class="game-card" onclick="openGame('snake')">
+                <div class="game-icon">🐍</div>
+                <h2>Snake</h2>
+                <p>Classic snake game - eat food and grow!</p>
+                <button class="play-btn">Play Now</button>
+            </div>
+
+            <div class="game-card" onclick="openGame('tictactoe')">
+                <div class="game -icon">⭕</div>
+                <h2>Tic-Tac-Toe</h2>
+                <p>Challenge a friend or play vs AI</p>
+                <button class="play-btn">Play Now</button>
+            </div>
+
+            <div class="game-card" onclick="openGame('memory')">
+                <div class="game-icon">🧠</div>
+                <h2>Memory Game</h2>
+                <p>Test your memory skills!</p>
+                <button class="play-btn">Play Now</button>
+            </div>
+
+            <div class="game-card" onclick="openGame('whack')">
+                <div class="game-icon">🔨</div>
+                <h2>Whack-a-Mole</h2>
+                <p>Test your reflexes!</p>
+                <button class="play-btn">Play Now</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="game-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeGame()">&times;</span>
+            <div id="game-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
